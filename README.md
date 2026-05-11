@@ -50,27 +50,27 @@ This analysis was conducted using RStudio and the following R packages:
 
 ### Weighted prevalence of sexual abstinence
 
-![Weighted prevalence](figures/Figure1_Weighted_Prevalence.png)
+![Weighted prevalence](Figure1_Weighted_Prevalence.png)
 
 ### Sexual abstinence by education level
 
-![Education](figures/Figure2_Education_Abstinence.png)
+![Education](Figure2_Education_Abstinence.png)
 
 ### Sexual abstinence by wealth index
 
-![Wealth](figures/Figure3_Wealth_Abstinence.png)
+![Wealth](Figure3_Wealth_Abstinence.png)
 
 ### Sexual abstinence by media exposure
 
-![Media](figures/Figure4_Media_Abstinence.png)
+![Media](Figure4_Media_Abstinence.png)
 
 ### Sexual abstinence by tobacco use
 
-![Tobacco](figures/Figure5_Tobacco_Abstinence.png)
+![Tobacco](Figure5_Tobacco_Abstinence.png)
 
 ### Adjusted odds ratio forest plot
 
-![Forest plot](figures/Figure6_ForestPlot_Adjusted_OR.png)
+![Forest plot](Figure6_ForestPlot_Adjusted_OR.png)
 
 ## Related Publication
 
